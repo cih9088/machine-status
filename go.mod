@@ -7,7 +7,7 @@ require (
 	github.com/Showmax/go-fqdn v0.0.0-20180501083314-6f60894d629f
 	github.com/gorilla/mux v1.7.4
 	github.com/gorilla/securecookie v1.1.1
-	github.com/gorilla/websocket v1.4.2
+	github.com/gorilla/websocket v1.5.3
 	github.com/sirupsen/logrus v1.8.3
 	github.com/spf13/cobra v1.0.0
 	github.com/spf13/viper v1.7.1
